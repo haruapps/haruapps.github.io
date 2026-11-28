@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Pixel Motion 3D</title>
+  <style>
+    :root {
+      --bg: #050814;
+      --card: rgba(255, 255, 255, 0.06);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f3f6ff;
+      --muted: rgba(243, 246, 255, 0.76);
+      --accent: #00e5ff;
+      --mint: #59ebd8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans", "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top center, #0e1635 0%, var(--bg) 58%, #0c0618 100%);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #041019;
+    }
+    h1 {
+      font-size: clamp(24px, 4vw, 32px);
+      margin: 0 0 6px;
+      color: #ffffff;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 24px;
+    }
+    .summary-box {
+      background: rgba(0, 229, 255, 0.10);
+      border: 1px solid rgba(0, 229, 255, 0.30);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 22px;
+      font-size: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 17px;
+      margin: 0 0 10px;
+      color: var(--mint);
+    }
+    p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 6px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    [data-lang] { display: none; }
+    body.lang-ja [data-lang="ja"] { display: block; }
+    body.lang-en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body class="lang-ja">
+  <div class="container">
+    <header>
+      <a class="back-link" href="./">&larr; Pixel Motion 3D</a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-ja" class="active" onclick="setLang('ja')">日本語</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <article data-lang="ja">
+      <h1>プライバシーポリシー</h1>
+      <p class="updated">最終更新日：2026年11月28日</p>
+
+      <div class="summary-box">
+        <strong>要約（完全オンデバイス処理・データ収集なし）：</strong><br>
+        Pixel Motion 3D は、ユーザーの写真・動画・個人情報・利用行動データを一切収集せず、外部サーバーへ送信しません。すべての AI 深度推定および 3D 描画はお使いの iPhone 端末内で完結します。
+      </div>
+
+      <div class="card">
+        <h2>1. 収集する情報について</h2>
+        <p>Pixel Motion 3D（以下「本アプリ」）は、アカウント登録を必要とせず、ユーザーの氏名、メールアドレス、位置情報、端末識別子（IDFA を含む）、解析データ、クラッシュ追跡データなどの個人情報を一切収集しません。</p>
+      </div>
+
+      <div class="card">
+        <h2>2. 写真ライブラリおよび画像・動画データの取り扱い</h2>
+        <p>本アプリは、以下の目的でのみ iOS の写真ライブラリ機能を使用します。</p>
+        <ul>
+          <li>ユーザーが明示的に選択した写真を読み込み、端末内で 3D 立体化・粒子アート描画を行うため</li>
+          <li>ユーザーが保存操作を行った際に、生成した 9:16 動画を写真ライブラリへ保存するため</li>
+        </ul>
+        <p>選択された写真、深度マップ、生成された動画はすべて端末内のメモリまたは一時領域のみで処理され、開発者または第三者のサーバーへアップロード・保存されることはありません。</p>
+      </div>
+
+      <div class="card">
+        <h2>3. モーションセンサー（ジャイロ・加速度）の利用</h2>
+        <p>本アプリは、端末の傾きに応じた 3D 視差表現や粒子物理演出のために CoreMotion センサーデータを使用します。これらのセンサーデータはリアルタイム描画のみに利用され、記録・保存・外部送信されることはありません。</p>
+      </div>
+
+      <div class="card">
+        <h2>4. アプリ内課金（StoreKit 2）について</h2>
+        <p>本アプリの Pro プラン（サブスクリプションおよび買い切り）の決済および購入状態の管理は、Apple Inc. の StoreKit（App Store）を通じて安全に処理されます。開発者がクレジットカード番号や Apple ID の支払い情報にアクセスすることはありません。購入履歴・請求に関する取り扱いは Apple のプライバシーポリシーに従います。</p>
+      </div>
+
+      <div class="card">
+        <h2>5. 第三者への提供・広告・トラッキング</h2>
+        <p>本アプリには第三者製の広告 SDK、解析 SDK、トラッキングツールは一切組み込まれていません。また、ユーザーデータを第三者へ販売・共有・提供することはありません。</p>
+      </div>
+
+      <div class="card">
+        <h2>6. 端末内に保存される設定情報</h2>
+        <p>本アプリは、初回オンボーディング完了状態や無料版の 1 日あたりの動画保存回数カウントなど、アプリ動作に必要な最小限の設定値のみを端末内（UserDefaults）に保存します。これらの情報は外部に送信されず、アプリを削除することで完全に消去されます。</p>
+      </div>
+
+      <div class="card">
+        <h2>7. 本ポリシーの変更およびお問い合わせ</h2>
+        <p>本プライバシーポリシーは、法令の変更やアプリ機能のアップデートに応じて改定される場合があります。重要な変更がある場合は本ページ上で公表します。</p>
+        <p>本ポリシーに関するお問い合わせは、公式サポート窓口（<a href="https://forms.gle/edGJPTBiGDdza9na8" target="_blank" rel="noopener noreferrer">お問い合わせフォーム</a>）よりご連絡ください。</p>
+      </div>
+    </article>
+
+    <article data-lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last Updated: November 28, 2026</p>
+
+      <div class="summary-box">
+        <strong>Summary (100% On-Device Processing • Data Not Collected):</strong><br>
+        Pixel Motion 3D does not collect, store, or transmit your photos, videos, personal data, or usage analytics to any external server. All AI depth estimation and 3D rendering take place entirely on your iPhone.
+      </div>
+
+      <div class="card">
+        <h2>1. Information We Collect</h2>
+        <p>Pixel Motion 3D ("the App") does not require an account and does not collect any personal information, including your name, email address, location data, advertising identifiers (IDFA), analytics, or behavioral tracking data.</p>
+      </div>
+
+      <div class="card">
+        <h2>2. Photos &amp; Media Processing</h2>
+        <p>The App accesses your iOS Photo Library solely when you explicitly choose to:</p>
+        <ul>
+          <li>Import a photo to generate 3D depth layers and particle art locally on your device.</li>
+          <li>Save an exported 9:16 video to your Photo Library at your request.</li>
+        </ul>
+        <p>All selected photos, generated depth maps, and rendered videos are processed exclusively in local device memory and temporary local storage. They are never uploaded to any external server or shared with third parties.</p>
+      </div>
+
+      <div class="card">
+        <h2>3. Motion Sensors</h2>
+        <p>The App uses device motion data (CoreMotion gyroscope and accelerometer) in real time to drive 3D parallax and particle physics effects. Motion data is never stored or transmitted off your device.</p>
+      </div>
+
+      <div class="card">
+        <h2>4. In-App Purchases (StoreKit 2)</h2>
+        <p>Subscriptions and one-time Pro purchases are processed exclusively by Apple Inc. through the App Store (StoreKit). The developer does not have access to your payment details or billing information. Billing and transaction records are governed by Apple's Privacy Policy.</p>
+      </div>
+
+      <div class="card">
+        <h2>5. Third-Party SDKs, Ads &amp; Tracking</h2>
+        <p>The App contains no third-party advertising SDKs, no analytics SDKs, and no cross-app tracking technologies. We do not sell, rent, or share user data with any third party.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. Local Preferences</h2>
+        <p>Minimal app preferences (such as onboarding completion status and daily free export count) are stored strictly locally on your device using iOS UserDefaults. This data never leaves your device and is deleted when you uninstall the App.</p>
+      </div>
+
+      <div class="card">
+        <h2>7. Changes &amp; Contact</h2>
+        <p>We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any updates will be posted on this page with an updated effective date.</p>
+        <p>If you have any questions about this Privacy Policy, please contact us via our official support form: <a href="https://forms.gle/edGJPTBiGDdza9na8" target="_blank" rel="noopener noreferrer">Contact Form</a>.</p>
+      </div>
+    </article>
+
+    <footer>
+      <span>&copy; 2026 Pixel Motion 3D</span>
+      <span>
+        <a href="./">Support</a> &middot;
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use (Apple EULA)</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.className = 'lang-' + lang;
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    (function initLang() {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get('lang');
+      if (q === 'en' || q === 'ja') {
+        setLang(q);
+      } else {
+        const nav = (navigator.language || 'en').toLowerCase();
+        setLang(nav.startsWith('ja') ? 'ja' : 'en');
+      }
+    })();
+  </script>
+</body>
+</html>

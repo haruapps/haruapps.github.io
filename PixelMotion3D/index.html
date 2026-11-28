@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Motion 3D — Support & App Information</title>
+  <style>
+    :root {
+      --bg: #050814;
+      --card: rgba(255, 255, 255, 0.06);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f3f6ff;
+      --muted: rgba(243, 246, 255, 0.72);
+      --accent: #00e5ff;
+      --mint: #59ebd8;
+      --pink: #ff6ec7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans", "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top center, #0e1635 0%, var(--bg) 58%, #0c0618 100%);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(0, 229, 255, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(0, 229, 255, 0.35);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #041019;
+    }
+    h1 {
+      font-size: clamp(26px, 4vw, 36px);
+      margin: 0 0 10px;
+      line-height: 1.25;
+      background: linear-gradient(120deg, #ffffff 0%, var(--accent) 55%, var(--mint) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .lead {
+      color: var(--muted);
+      margin: 0 0 28px;
+      font-size: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      backdrop-filter: blur(12px);
+    }
+    h2 {
+      font-size: 18px;
+      margin: 0 0 12px;
+      color: #ffffff;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    li { margin-bottom: 8px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+    }
+    .btn.primary {
+      background: linear-gradient(135deg, var(--accent), var(--mint));
+      color: #041019;
+      border: none;
+    }
+    .btn:hover { text-decoration: none; opacity: 0.92; }
+    .faq dt {
+      font-weight: 700;
+      color: #ffffff;
+      margin-top: 14px;
+    }
+    .faq dd {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    [data-lang] { display: none; }
+    body.lang-ja [data-lang="ja"] { display: block; }
+    body.lang-en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body class="lang-ja">
+  <div class="container">
+    <header>
+      <div class="brand">
+        <span class="badge">iOS 17+ • On-Device Metal &amp; Core ML</span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-ja" class="active" onclick="setLang('ja')">日本語</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <section data-lang="ja">
+      <h1>Pixel Motion 3D</h1>
+      <p class="lead">
+        たった1枚の写真を、生きているような立体3Dレイヤーと光の粒子アートへ変換する iOS アプリです。すべての深度推定と描画を iPhone 端末内で完結し、9:16 / 60fps のシネマティック動画を書き出せます。
+      </p>
+
+      <div class="card">
+        <h2>主な特徴</h2>
+        <ul>
+          <li><strong>100% オンデバイス AI 処理</strong>：Apple Neural Engine（Core ML）と Apple Vision を活用し、写真データは一切外部サーバーへ送信されません。</li>
+          <li><strong>純 Metal 異方性 3D ガウシアンスプラット</strong>：ジャイロ視差・一眼レフ級ピント移動（DOF）・光の粒子分解＆再構成をリアルタイム 60fps で体験できます。</li>
+          <li><strong>季節 VFX ＆ 3D 背景合成</strong>：桜吹雪・紅葉・雪が被写体の前後を自然に交差し、風景写真との 3D 合成にも対応します。</li>
+          <li><strong>9:16 / 60fps 動画書き出し</strong>：自動カメラワークと BGM / 効果音付きで、Reels・TikTok・Shorts 向けの作品動画を簡単に作成できます。</li>
+        </ul>
+        <div class="links">
+          <a class="btn primary" href="./privacy.html">プライバシーポリシー</a>
+          <a class="btn" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">利用規約（Apple 標準 EULA）</a>
+          <a class="btn" href="https://forms.gle/edGJPTBiGDdza9na8" target="_blank" rel="noopener noreferrer">サポート・お問い合わせ</a>
+        </div>
+      </div>
+
+      <div class="card faq">
+        <h2>よくある質問（FAQ）</h2>
+        <dl>
+          <dt>Q. 選んだ写真や書き出した動画はサーバーにアップロードされますか？</dt>
+          <dd>いいえ。深度推定・人物切り抜き・背景補完・動画書き出しはすべてお使いの iPhone 上で完結します。外部サーバーへ写真や動画が送信されることはありません。</dd>
+          <dt>Q. サブスクリプションの管理・解約・購入復元はどこからできますか？</dt>
+          <dd>解約・プラン変更は iPhone の「設定」＞「Apple Account（Apple ID）」＞「サブスクリプション」からいつでも行えます。機種変更時などの復元は、アプリ内の Pro 画面にある「購入を復元する」をタップしてください。</dd>
+          <dt>Q. 動作環境を教えてください。</dt>
+          <dd>iOS 17.0 以降の iPhone に対応しています。</dd>
+        </dl>
+      </div>
+
+      <div class="card">
+        <h2>サポート窓口</h2>
+        <p style="margin: 0; color: var(--muted); font-size: 14px;">
+          不具合のご報告・機能のご要望・お問い合わせは、公式お問い合わせフォームよりご連絡ください：<br>
+          <a href="https://forms.gle/edGJPTBiGDdza9na8" target="_blank" rel="noopener noreferrer">https://forms.gle/edGJPTBiGDdza9na8</a>
+        </p>
+      </div>
+    </section>
+
+    <section data-lang="en">
+      <h1>Pixel Motion 3D</h1>
+      <p class="lead">
+        Turn any single photo into living 3D depth layers, luminous particle art, and 9:16 60fps cinema — powered 100% on-device by Apple Core ML and Metal.
+      </p>
+
+      <div class="card">
+        <h2>Highlights</h2>
+        <ul>
+          <li><strong>100% On-Device AI Processing</strong>: Depth estimation, portrait segmentation, and rendering run entirely on your iPhone. Your photos never leave your device.</li>
+          <li><strong>Pure Metal 3D Gaussian Splats</strong>: Smooth gyroscope parallax, DSLR-style tap-to-focus (DOF), and luminous particle dispersion at 60fps.</li>
+          <li><strong>Seasonal VFX &amp; 3D Composites</strong>: Sakura petals, autumn leaves, and snow weave naturally in front of and behind your subject with shared depth buffering.</li>
+          <li><strong>9:16 / 60fps Video Export</strong>: Export crisp vertical videos with automatic camerawork and synthesized ambient soundtracks for Reels, TikTok, and Shorts.</li>
+        </ul>
+        <div class="links">
+          <a class="btn primary" href="./privacy.html?lang=en">Privacy Policy</a>
+          <a class="btn" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use (Apple Standard EULA)</a>
+          <a class="btn" href="https://forms.gle/edGJPTBiGDdza9na8" target="_blank" rel="noopener noreferrer">Support &amp; Feedback</a>
+        </div>
+      </div>
+
+      <div class="card faq">
+        <h2>Frequently Asked Questions</h2>
+        <dl>
+          <dt>Q. Are my photos or videos uploaded to any external server?</dt>
+          <dd>No. All AI depth estimation, portrait cutout, inpainting, and 60fps video rendering run strictly on your iPhone.</dd>
+          <dt>Q. How do I manage, cancel, or restore my Pro subscription?</dt>
+          <dd>You can manage or cancel subscriptions anytime in iOS Settings &gt; Apple Account &gt; Subscriptions. To restore a previous purchase on a new device, tap "Restore Purchases" on the Pro screen inside the app.</dd>
+          <dt>Q. What devices are supported?</dt>
+          <dd>iPhone running iOS 17.0 or later.</dd>
+        </dl>
+      </div>
+
+      <div class="card">
+        <h2>Contact &amp; Support</h2>
+        <p style="margin: 0; color: var(--muted); font-size: 14px;">
+          For bug reports, feature requests, or support inquiries, please reach out via our official support form:<br>
+          <a href="https://forms.gle/edGJPTBiGDdza9na8" target="_blank" rel="noopener noreferrer">https://forms.gle/edGJPTBiGDdza9na8</a>
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Pixel Motion 3D</span>
+      <span>
+        <a href="./privacy.html">Privacy Policy</a> &middot;
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.className = 'lang-' + lang;
+      document.documentElement.lang = lang;
+      document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    (function initLang() {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get('lang');
+      if (q === 'en' || q === 'ja') {
+        setLang(q);
+      } else {
+        const nav = (navigator.language || 'en').toLowerCase();
+        setLang(nav.startsWith('ja') ? 'ja' : 'en');
+      }
+    })();
+  </script>
+</body>
+</html>

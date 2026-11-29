@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pixel Motion 3D — Support & App Information</title>
+  <meta name="description" content="Turn any single photo into living 3D depth layers, luminous particle art, and 9:16 60fps cinema — powered 100% on-device by Apple Core ML and Metal.">
   <style>
     :root {
       --bg: #050814;
@@ -162,59 +163,17 @@
     body.lang-en [data-lang="en"] { display: block; }
   </style>
 </head>
-<body class="lang-ja">
+<body class="lang-en">
   <div class="container">
     <header>
       <div class="brand">
         <span class="badge">iOS 17+ • On-Device Metal &amp; Core ML</span>
       </div>
       <div class="lang-switch" role="group" aria-label="Language">
-        <button id="btn-ja" class="active" onclick="setLang('ja')">日本語</button>
-        <button id="btn-en" onclick="setLang('en')">English</button>
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-ja" onclick="setLang('ja')">日本語</button>
       </div>
     </header>
-
-    <section data-lang="ja">
-      <h1>Pixel Motion 3D</h1>
-      <p class="lead">
-        たった1枚の写真を、生きているような立体3Dレイヤーと光の粒子アートへ変換する iOS アプリです。すべての深度推定と描画を iPhone 端末内で完結し、9:16 / 60fps のシネマティック動画を書き出せます。
-      </p>
-
-      <div class="card">
-        <h2>主な特徴</h2>
-        <ul>
-          <li><strong>100% オンデバイス AI 処理</strong>：Apple Neural Engine（Core ML）と Apple Vision を活用し、写真データは一切外部サーバーへ送信されません。</li>
-          <li><strong>純 Metal 異方性 3D ガウシアンスプラット</strong>：ジャイロ視差・一眼レフ級ピント移動（DOF）・光の粒子分解＆再構成をリアルタイム 60fps で体験できます。</li>
-          <li><strong>季節 VFX ＆ 3D 背景合成</strong>：桜吹雪・紅葉・雪が被写体の前後を自然に交差し、風景写真との 3D 合成にも対応します。</li>
-          <li><strong>9:16 / 60fps 動画書き出し</strong>：自動カメラワークと BGM / 効果音付きで、Reels・TikTok・Shorts 向けの作品動画を簡単に作成できます。</li>
-        </ul>
-        <div class="links">
-          <a class="btn primary" href="./privacy.html">プライバシーポリシー</a>
-          <a class="btn" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">利用規約（Apple 標準 EULA）</a>
-          <a class="btn" href="https://forms.gle/edGJPTBiGDdza9na8" target="_blank" rel="noopener noreferrer">サポート・お問い合わせ</a>
-        </div>
-      </div>
-
-      <div class="card faq">
-        <h2>よくある質問（FAQ）</h2>
-        <dl>
-          <dt>Q. 選んだ写真や書き出した動画はサーバーにアップロードされますか？</dt>
-          <dd>いいえ。深度推定・人物切り抜き・背景補完・動画書き出しはすべてお使いの iPhone 上で完結します。外部サーバーへ写真や動画が送信されることはありません。</dd>
-          <dt>Q. サブスクリプションの管理・解約・購入復元はどこからできますか？</dt>
-          <dd>解約・プラン変更は iPhone の「設定」＞「Apple Account（Apple ID）」＞「サブスクリプション」からいつでも行えます。機種変更時などの復元は、アプリ内の Pro 画面にある「購入を復元する」をタップしてください。</dd>
-          <dt>Q. 動作環境を教えてください。</dt>
-          <dd>iOS 17.0 以降の iPhone に対応しています。</dd>
-        </dl>
-      </div>
-
-      <div class="card">
-        <h2>サポート窓口</h2>
-        <p style="margin: 0; color: var(--muted); font-size: 14px;">
-          不具合のご報告・機能のご要望・お問い合わせは、公式お問い合わせフォームよりご連絡ください：<br>
-          <a href="https://forms.gle/edGJPTBiGDdza9na8" target="_blank" rel="noopener noreferrer">https://forms.gle/edGJPTBiGDdza9na8</a>
-        </p>
-      </div>
-    </section>
 
     <section data-lang="en">
       <h1>Pixel Motion 3D</h1>
@@ -258,10 +217,52 @@
       </div>
     </section>
 
+    <section data-lang="ja">
+      <h1>Pixel Motion 3D</h1>
+      <p class="lead">
+        たった1枚の写真を、生きているような立体3Dレイヤーと光の粒子アートへ変換する iOS アプリです。すべての深度推定と描画を iPhone 端末内で完結し、9:16 / 60fps のシネマティック動画を書き出せます。
+      </p>
+
+      <div class="card">
+        <h2>主な特徴</h2>
+        <ul>
+          <li><strong>100% オンデバイス AI 処理</strong>：Apple Neural Engine（Core ML）と Apple Vision を活用し、写真データは一切外部サーバーへ送信されません。</li>
+          <li><strong>純 Metal 異方性 3D ガウシアンスプラット</strong>：ジャイロ視差・一眼レフ級ピント移動（DOF）・光の粒子分解＆再構成をリアルタイム 60fps で体験できます。</li>
+          <li><strong>季節 VFX ＆ 3D 背景合成</strong>：桜吹雪・紅葉・雪が被写体の前後を自然に交差し、風景写真との 3D 合成にも対応します。</li>
+          <li><strong>9:16 / 60fps 動画書き出し</strong>：自動カメラワークと BGM / 効果音付きで、Reels・TikTok・Shorts 向けの作品動画を簡単に作成できます。</li>
+        </ul>
+        <div class="links">
+          <a class="btn primary" href="./privacy.html?lang=ja">プライバシーポリシー</a>
+          <a class="btn" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">利用規約（Apple 標準 EULA）</a>
+          <a class="btn" href="https://forms.gle/edGJPTBiGDdza9na8" target="_blank" rel="noopener noreferrer">サポート・お問い合わせ</a>
+        </div>
+      </div>
+
+      <div class="card faq">
+        <h2>よくある質問（FAQ）</h2>
+        <dl>
+          <dt>Q. 選んだ写真や書き出した動画はサーバーにアップロードされますか？</dt>
+          <dd>いいえ。深度推定・人物切り抜き・背景補完・動画書き出しはすべてお使いの iPhone 上で完結します。外部サーバーへ写真や動画が送信されることはありません。</dd>
+          <dt>Q. サブスクリプションの管理・解約・購入復元はどこからできますか？</dt>
+          <dd>解約・プラン変更は iPhone の「設定」＞「Apple Account（Apple ID）」＞「サブスクリプション」からいつでも行えます。機種変更時などの復元は、アプリ内の Pro 画面にある「購入を復元する」をタップしてください。</dd>
+          <dt>Q. 動作環境を教えてください。</dt>
+          <dd>iOS 17.0 以降の iPhone に対応しています。</dd>
+        </dl>
+      </div>
+
+      <div class="card">
+        <h2>サポート窓口</h2>
+        <p style="margin: 0; color: var(--muted); font-size: 14px;">
+          不具合のご報告・機能のご要望・お問い合わせは、公式お問い合わせフォームよりご連絡ください：<br>
+          <a href="https://forms.gle/edGJPTBiGDdza9na8" target="_blank" rel="noopener noreferrer">https://forms.gle/edGJPTBiGDdza9na8</a>
+        </p>
+      </div>
+    </section>
+
     <footer>
       <span>&copy; 2026 Pixel Motion 3D</span>
       <span>
-        <a href="./privacy.html">Privacy Policy</a> &middot;
+        <a id="footer-privacy" href="./privacy.html">Privacy Policy</a> &middot;
         <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use</a>
       </span>
     </footer>
@@ -271,8 +272,9 @@
     function setLang(lang) {
       document.body.className = 'lang-' + lang;
       document.documentElement.lang = lang;
-      document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');
+      document.getElementById('footer-privacy').href = './privacy.html?lang=' + lang;
     }
     (function initLang() {
       const params = new URLSearchParams(window.location.search);

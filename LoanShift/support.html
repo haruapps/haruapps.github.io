@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>サポート・よくある質問 | LoanShift</title>
+  <style>
+    :root {
+      --bg: #f4f7f8;
+      --card: #ffffff;
+      --text: #1c282d;
+      --muted: #5a6b73;
+      --accent: #176b80;
+      --border: #dce4e8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101618;
+        --card: #192226;
+        --text: #eef3f5;
+        --muted: #9eb0b8;
+        --accent: #4fb0c6;
+        --border: #2a373d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 16px 56px;
+    }
+    header {
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 12%, transparent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 26px;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 0 0 12px;
+      color: var(--accent);
+    }
+    h3 {
+      font-size: 15px;
+      margin: 16px 0 4px;
+    }
+    h3:first-of-type { margin-top: 0; }
+    p {
+      font-size: 15px;
+      margin: 0 0 10px;
+    }
+    .note {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">LoanShift サポート</div>
+      <h1>サポート・よくある質問</h1>
+      <p class="subtitle">住宅ローン変動金利シミュレーター（対象：iPhone / iOS 16.0以降）</p>
+    </header>
+
+    <section class="card">
+      <h2>よくある質問</h2>
+
+      <h3>Q. 入力したデータは外部に送信されますか？</h3>
+      <p>
+        送信されません。アカウント登録やログインは不要で、入力内容や保存プランはすべてお使いの端末内のみに保存されます。
+      </p>
+
+      <h3>Q. 金融機関のシミュレーションと数円〜数千円ずれることがあります。</h3>
+      <p>
+        本アプリの月利計算は一般的な「年利 ÷ 12」を採用していますが、金融機関ごとに日割り計算、1円未満の端数処理、ボーナス月の扱い、金利見直しタイミング等が異なるため差が生じる場合があります。正式な返済額は各金融機関の返済予定表等をご確認ください。
+      </p>
+
+      <h3>Q. 5年ルール・125%ルール・未払利息はどう計算されていますか？</h3>
+      <p>
+        元利均等返済において、5年ルールは60回（5年）ごとに返済額を再計算し、125%ルールは新しい返済額を直前の1.25倍以内に制限します。金利上昇により当月の発生利息が毎月の返済額を上回った場合、不足分を未払利息として累積し、警告表示でお知らせします。
+      </p>
+
+      <h3>Q. 借り入れ途中で金利が変わるケースや繰り上げ返済は試せますか？</h3>
+      <p>
+        はい。「試算」タブのシナリオボタンやカスタム編集で段階的な金利変更を設定できます。「繰上」タブでは月単位で複数回、期間短縮型と返済額軽減型を混在させてシミュレーションできます。
+      </p>
+
+      <h3>Q. データを初期化したい場合は？</h3>
+      <p>
+        「明細・データ」タブ →「データ」の下部にある「すべてのデータを初期状態に戻す」から初期化できます。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>免責事項</h2>
+      <p class="note">
+        本アプリは完全中立の試算ツールであり、特定の金融機関・住宅ローン商品・借り方・投資判断を推奨するものではありません。表示される金額は概算値であり、実際の契約内容・返済額を保証するものではありません。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>お問い合わせ</h2>
+      <p>
+        不具合報告・ご質問・ご要望などは、以下のフォームよりご連絡ください。原則として個人情報の入力は不要です。お差し支えなければ「ご利用端末」「iOSバージョン」「アプリのバージョン」を添えていただけると助かります。
+      </p>
+      <p>
+        お問い合わせフォーム：<a href="https://forms.gle/8HrNq5hTi4CMiGPc7" target="_blank" rel="noopener noreferrer">LoanShift お問い合わせ・ご要望フォーム</a><br>
+        プライバシーポリシー：<a href="./privacy.html">こちら</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Haru Apps
+    </footer>
+  </main>
+</body>
+</html>

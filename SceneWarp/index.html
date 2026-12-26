@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SceneWarp — Support &amp; App Information</title>
+  <meta name="description" content="Replace video backgrounds with 3D stages, 360° panoramas, portrait blur, or transparent HEVC with Alpha MOV — 100% on-device on iPhone.">
+  <style>
+    :root {
+      --bg: #050814;
+      --card: rgba(255, 255, 255, 0.06);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f3f6ff;
+      --muted: rgba(243, 246, 255, 0.74);
+      --accent: #00e5ff;
+      --mint: #29e0a8;
+      --purple: #9d7bff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans", "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top center, #0e1635 0%, var(--bg) 58%, #0c0618 100%);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    .container { max-width: 780px; margin: 0 auto; padding: 40px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+    .badge {
+      display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
+      padding: 4px 10px; border-radius: 999px;
+      background: rgba(0, 229, 255, 0.14); color: var(--accent); border: 1px solid rgba(0, 229, 255, 0.35);
+    }
+    .lang-switch { display: inline-flex; background: rgba(255,255,255,0.08); border: 1px solid var(--border); border-radius: 999px; padding: 3px; gap: 4px; }
+    .lang-switch button { border: none; background: transparent; color: var(--muted); font-size: 13px; font-weight: 600; padding: 6px 14px; border-radius: 999px; cursor: pointer; }
+    .lang-switch button.active { background: var(--accent); color: #041019; }
+    h1 {
+      font-size: clamp(28px, 4vw, 38px); margin: 0 0 10px; line-height: 1.25;
+      background: linear-gradient(120deg, #ffffff 0%, var(--accent) 55%, var(--mint) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .lead { color: var(--muted); margin: 0 0 26px; font-size: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 22px 24px; margin-bottom: 18px; backdrop-filter: blur(12px); }
+    h2 { font-size: 18px; margin: 0 0 12px; color: #fff; }
+    ul { margin: 0; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 12px;
+      font-size: 14px; font-weight: 600; border: 1px solid var(--border); background: rgba(255,255,255,0.08); color: #fff;
+    }
+    .btn.primary { background: linear-gradient(135deg, var(--accent), var(--mint)); color: #041019; border: none; }
+    .btn:hover { text-decoration: none; opacity: 0.92; }
+    .faq dt { font-weight: 700; color: #fff; margin-top: 14px; }
+    .faq dd { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+    footer {
+      margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--border);
+      font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    }
+    [data-lang] { display: none; }
+    body.lang-ja [data-lang="ja"] { display: block; }
+    body.lang-en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body class="lang-en">
+  <div class="container">
+    <header>
+      <span class="badge">100% On-Device &bull; iOS</span>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-ja" onclick="setLang('ja')">日本語</button>
+      </div>
+    </header>
+
+    <article data-lang="en">
+      <h1>SceneWarp</h1>
+      <p class="lead">Replace video backgrounds with 3D stages, 360° panoramas, portrait blur, custom photos/videos, or transparent HEVC with Alpha MOV — processed 100% on your iPhone.</p>
+
+      <div class="card">
+        <h2>Key Features</h2>
+        <ul>
+          <li><strong>100% On-Device AI Cutout:</strong> Smooth, flicker-free person segmentation with Apple Neural Engine and temporal smoothing — no uploads required.</li>
+          <li><strong>3D Stages &amp; 360° Spaces:</strong> Live Arena, Acoustic Studio, Night City Loft, Winter Lights, plus 4 seamless 360° panoramas with lighting &amp; exposure matching.</li>
+          <li><strong>Transparent MOV Export (HEVC with Alpha):</strong> Export clean alpha-channel clips ready for pro video editors, or chroma-key green/blue screens.</li>
+          <li><strong>Before/After Split Compare:</strong> Slide the glowing divider in real time to verify edge accuracy against your original footage.</li>
+          <li><strong>Flexible Aspect Ratios:</strong> 9:16, 16:9, 1:1, or original video ratio with multi-touch subject &amp; background positioning.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Frequently Asked Questions</h2>
+        <dl class="faq">
+          <dt>Are my videos uploaded to any server?</dt>
+          <dd>No. All segmentation, rendering, and video export run completely offline on your iPhone.</dd>
+          <dt>Why does my transparent MOV look black in the Photos preview?</dt>
+          <dd>iOS Preview renders transparent pixels over black. Share the saved MOV file to an alpha-capable video editor (such as Final Cut Pro, iMovie, Keynote, or VN) to preserve transparency. For apps that do not support alpha MOV, use the Green Screen preset.</dd>
+          <dt>How do I restore my Pro purchase or manage a subscription?</dt>
+          <dd>Tap "Restore Purchases" at the bottom of the SceneWarp Pro paywall. Manage or cancel subscriptions anytime in iPhone Settings &gt; Apple ID &gt; Subscriptions. The Lifetime plan is a one-time purchase with no auto-renewal.</dd>
+        </dl>
+      </div>
+
+      <div class="card">
+        <h2>Support &amp; Legal</h2>
+        <p>Need help or want to report an issue? Contact us anytime using the support form below.</p>
+        <div class="links">
+          <a class="btn primary" href="https://forms.gle/4tsu6bXiF5qcx6Ue8" target="_blank" rel="noopener noreferrer">Contact Support</a>
+          <a class="btn" href="./privacy.html?lang=en">Privacy Policy</a>
+          <a class="btn" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use (Apple EULA)</a>
+        </div>
+      </div>
+    </article>
+
+    <article data-lang="ja">
+      <h1>SceneWarp</h1>
+      <p class="lead">人物動画の背景を、3D ステージ・360° パノラマ空間・背景ぼかし・写真/動画・透明背景 MOV（HEVC with Alpha）へ。すべての処理を iPhone 端末内で完結できます。</p>
+
+      <div class="card">
+        <h2>主な機能</h2>
+        <ul>
+          <li><strong>完全オンデバイス AI 切り抜き：</strong>Apple Neural Engine と時間平滑化により、髪や輪郭を滑らかに切り抜き。動画を外部サーバーへ送信しません。</li>
+          <li><strong>3D ステージ &amp; 360° 空間：</strong>ライブアリーナ、レコーディング室、夜景ロフト、冬のイルミ通り、360° パノラマ 4 種を収録。露出・環境光・接地影まで自動馴染み。</li>
+          <li><strong>透明背景 MOV 出力（HEVC with Alpha）：</strong>アルファ付き動画として他編集アプリへ連携可能。非対応アプリ向けのグリーンバック／ブルーバックも完備。</li>
+          <li><strong>Before / After 比較スライダー：</strong>境界線を指でスライドし、元映像と合成後のエッジ精度をリアルタイム確認。</li>
+          <li><strong>マルチ比率 &amp; 直感操作：</strong>9:16 / 16:9 / 1:1 / 元比率に対応し、人物・背景をピンチ＆ドラッグで自由に配置できます。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>よくある質問（FAQ）</h2>
+        <dl class="faq">
+          <dt>動画が外部サーバーへアップロードされることはありますか？</dt>
+          <dd>いいえ。人物切り抜き・3D 描画・書き出しのすべてがお使いの iPhone 上で完結し、外部へ送信されません。</dd>
+          <dt>透明背景 MOV がプレビュー上で黒く見えます。</dt>
+          <dd>iOS 標準プレビューでは透明部分が黒く表示されます。「ファイル保存 / 共有」から透過対応の動画編集アプリ（Final Cut Pro / iMovie / Keynote / VN 等）へ渡すと透明のまま合成できます。非対応アプリではグリーンバック出力をご利用ください。</dd>
+          <dt>Pro プランの復元・解約方法を教えてください。</dt>
+          <dd>Pro 案内画面下部の「購入を復元」から復元できます。自動更新プランの解約・管理は iPhone の「設定 &gt; Apple ID &gt; サブスクリプション」からいつでも行えます。買い切りプランは自動更新されません。</dd>
+        </dl>
+      </div>
+
+      <div class="card">
+        <h2>サポート &amp; 法務情報</h2>
+        <p>ご不明点・不具合のご報告は下記お問い合わせフォームよりお気軽にご連絡ください。</p>
+        <div class="links">
+          <a class="btn primary" href="https://forms.gle/4tsu6bXiF5qcx6Ue8" target="_blank" rel="noopener noreferrer">お問い合わせフォーム</a>
+          <a class="btn" href="./privacy.html?lang=ja">プライバシーポリシー</a>
+          <a class="btn" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">利用規約（Apple 標準 EULA）</a>
+        </div>
+      </div>
+    </article>
+
+    <footer>
+      <span>&copy; 2026 SceneWarp (haruapps)</span>
+      <span>
+        <a id="footer-privacy" href="./privacy.html">Privacy Policy</a> &middot;
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.className = 'lang-' + lang;
+      document.documentElement.lang = lang;
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');
+      document.getElementById('footer-privacy').href = './privacy.html?lang=' + lang;
+    }
+    (function initLang() {
+      const q = new URLSearchParams(window.location.search).get('lang');
+      if (q === 'en' || q === 'ja') {
+        setLang(q);
+      } else {
+        setLang((navigator.language || 'en').toLowerCase().startsWith('ja') ? 'ja' : 'en');
+      }
+    })();
+  </script>
+</body>
+</html>
